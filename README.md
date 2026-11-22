@@ -1,4 +1,4 @@
-# 별의 커비 리벤지 오브 드림랜드 - Vs. 마버로아 (Revenge of Dream Land Deluxe - Vs Magolor)
+# 별의 커비 Wii 디럭스 리벤지 오브 드림랜드 - Vs. 마버로아 (Revenge of Dream Land Deluxe - Vs Magolor)
 
 『별의 커비 리벤지 오브 드림랜드(Revenge of Dream Land)』의 모드 요소를 『별의 커비 Wii 디럭스』로 부분 이식한 모드입니다. 최종 보스 마버로아와의 전투 및 6번째 슈퍼 능력인 보팔 커터가 포함되어 있습니다.
 
